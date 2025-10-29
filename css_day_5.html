@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> css day 5 </title>
+        <style>
+            span{
+                font-size: x-large;
+                font-weight: bolder;
+            }
+            .mystyle::first-letter{
+
+                font-size: xx-large;
+                font-weight: bold;
+
+            }
+            .mydiv{
+                width: 200px;
+                height: 100px;
+                /* border: 2px solid blue; */
+                margin: 10px;
+                padding: 10px;
+                text-align: center;
+                overflow: scroll;
+                /* outline: 2px solid seagreen; */
+                box-shadow: 20px 10px 30px cornflowerblue;
+                background-color: yellowgreen;
+                color: blue;
+                border-radius: 20px;
+
+                background-image: url(./assest/barbie_pic.jpg);
+
+            }
+            img{
+                float: right;
+                /* float: left; */
+            }
+            button{
+                /* float: right; */
+                float: left;
+            }
+            a:link, a:visited{
+                background-color: brown;
+                color: burlywood;
+                padding: 2px;
+                text-align: center;
+                text-decoration: none;
+                /* display: block; */
+                display: inline-block;
+                border-radius: 10px;
+            }
+            a:hover, a:active{
+                background-color:blue;
+                text-decoration: underline solid 2px springgreen;
+
+            }
+            /* table{
+
+                width: 100%;
+                /* border-collapse:collapse; */
+                /* border-collapse: separate;
+            }
+            th{
+                height: 70px;
+                background-color: lightgreen;
+                color: black;
+            }
+            td{
+                height: 50px;
+                text-align: center;
+                /* vertical-align: bottom;
+                vertical-align: top; 
+                vertical-align: middle;
+             }
+             /* table,th,td{
+
+                border: 1px solid seagreen;
+                
+            } */
+            /* table,tr{
+                border: 2px solid sandybrown; 
+            /* } */
+
+
+            table{
+                border-collapse: collapse;
+                width: 100%;
+            }
+            th, td{
+                padding: 10px;
+                text-align: center;
+                border-bottom: 2px solid hotpink;
+            }
+            tr:hover{
+                background-color: darkmagenta;
+                border-bottom: 5px solid black;
+            }
+
+            tr:nth-child(even){
+
+                    background-color: gray;
+            }
+            tr:nth-child(odd){
+
+                    background-color:darksalmon;
+            }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </style>
+    </head>
+    <body>
+        <p><span>M</span>y<span>&nbsp;B</span>log</p>
+        <p class="mystyle"> warm up</p>
+
+
+        <a href="https://en.wikipedia.org/wiki/Nature_(journal)"> Nature </a>
+
+        <div class="mydiv">
+            <p> Welcome to my blog </p>
+            <p> Welcome to my blog </p>
+            <p> Welcome to my blog </p>
+            <p> Welcome to my blog </p>
+            <p> Welcome to my blog </p>
+
+        </div>
+        <p> 
+            <img src="./assest/barbie_pic.jpg" width="100" height="100">
+            It has core editorial offices across the United States, continental Europe, 
+            and Asia under the international scientific publishing company</p>
+
+            <br>
+
+            
+
+            <button> Submit </button>
+
+            <br><br><br>
+
+            <hr>
+
+            <table>
+                <tr>
+                    <th> First Name </th>
+                    <th> Last Name </th>
+                    <th> Skills </th>
+                </tr>
+                <tr>
+                    <td> Priya </td>
+                    <td> M </td>
+                    <td> Developer </td>
+                </tr>
+            </table>
+    </body>
+</html>

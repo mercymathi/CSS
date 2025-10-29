@@ -1,0 +1,177 @@
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> PACAFIC </title>
+
+    <style>
+        body {
+            background-image: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);
+        }
+
+        .title {
+            background-color: rgb(96, 98, 98);
+            background-image: url(./assest/bg_project_css.jpeg);
+            color: rgb(86, 230, 230);
+            /* border-radius: 50% 20% / 10% 40%; */
+            padding: 5px;
+            text-align: left;
+            width: 100%;
+            font-family: 'Montserrat', 'Quicksand', 'Raleway', sans-serif;
+            box-shadow: 0px 10px 5px rgb(57, 123, 123);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            text-align: right;
+            list-style: none;
+            padding: 5px;
+            margin: 5px;
+            height: 10px;
+
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 10px;
+
+
+        }
+
+        nav ul li a {
+            color: rgb(252, 254, 254);
+            text-decoration: none;
+
+        }
+
+        nav ul li a:visited {
+            color: rgb(250, 253, 253);
+        }
+
+        nav ul li a:hover {
+            color: rgb(6, 255, 64);
+        }
+
+        .categories h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .category-grid {
+
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+
+            padding: 20px;
+            margin: 0 auto;
+            max-width: 1000px;
+
+        }
+
+        .category-card {
+            background: white;
+            border-radius: 0px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .category-card img {
+            width: 100%;
+            border-radius: 0px;
+            margin-bottom: 10px;
+        }
+
+        .footer {
+            background-color: rgb(96, 98, 98);
+            color:rgb(240, 248, 255);
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+
+        .footer-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .footer-links {
+            margin-top: 10px;
+        }
+
+        .footer-links a {
+            color:rgb(217, 217, 209);
+            margin: 0 10px;
+            text-decoration: none;
+            font-size: 0.9em;
+        }
+
+        .footer-links a:hover {
+            color:rgb(252, 252, 252);
+            text-decoration: underline;
+        }
+    </style>
+
+
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <div class="title">
+                <h1><i>PACAFIC</i></h1>
+
+                <nav>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">Cart</a></li>
+                        <li><a href="#">Login</a></li>
+                    </ul>
+                </nav>
+            </div>
+    </header>
+
+    <section class="categories">
+
+        <h2>Shop by Category</h2>
+
+        <div class="category-grid">
+            <div class="category-card">
+                <img src="./assest/beauty_project_css.jpeg" alt="Beauty">
+                <h3>Beauty</h3>
+            </div>
+            <div class="category-card">
+                <img src="./assest/fashion_project_css.avif" alt="Clothing">
+                <h3>Fashion</h3>
+            </div>
+            <div class="category-card">
+                <img src="./assest/home_project_css.jpg" alt="Home">
+                <h3>Home</h3>
+            </div>
+            <div class="category-card">
+                <img src="./assest/electronics_project_css.jpg" alt="Electronics">
+                <h3>Electronics</h3>
+            </div>
+        </div>
+    </section>
+    </div>
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 pacafic. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

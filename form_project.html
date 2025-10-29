@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title> REGISTRATION </title>
+
+    <style>
+        .form-group {
+            align-items: center;
+            margin-bottom: 15px;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .form-group label {
+            width: 200px;
+            font-weight: bold;
+            text-align: right;
+            margin: 0 20px 0 0;
+        }
+
+        .form-group input {
+
+            padding: 8px;
+            font-size: 12px;
+            width: 300px;
+
+        }
+
+        .form-group select,
+        textarea,
+        input[type="file"] {
+            padding: 8px;
+            font-size: 12px;
+            width: 300px;
+
+        }
+
+
+
+        form {
+            background-color: rgba(253, 131, 231, 0.272);
+            width: 900px;
+            height: 900px;
+            padding: 40px;
+            margin: 40px;
+            color: aliceblue;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+        }
+    </style>
+
+
+</head>
+
+
+
+<body style="background-image: url(./assest/SRL_image_1.webp);display: flex; justify-content: center;">
+
+
+    <form>
+
+
+        <fieldset style="width: 870px; height: 900px;">
+
+
+            <legend style="font-size: 25px;" text-align="center"> STUDENT REGISTRATION FORM </legend>
+            <br><br><br>
+
+
+            <div class="form-group">
+                <label> Enter the student ID </label>
+                <input type="text" placeholder="Enter your StudentID (ex:ID0000000)" required>
+            </div>
+
+            <div class="form-group">
+                <label> Student Name </label>
+                <input type="TEXT" placeholder="Enter your full name" required maxlength="100">
+            </div>
+
+
+
+            <div class="form-group">
+                <label> Enter the Email ID </label>
+                <input type="email" placeholder="Enter your emailID" required>
+            </div>
+
+            <div class="form-group">
+                <label> Contact Number </label>
+                <input type="tel" placeholder="Enter number with country code" required pattern="[0-9]{10}">
+            </div>
+
+
+
+
+            <div class="form-group">
+                <label>Gender</label>
+                <div style="display: flex; gap: 1px;">
+                    <label style="display: flex; align-items: center; gap: 15px;">
+                        <input type="radio" name="gender" value="Male"> Male
+                    </label>
+                    <label style="display: flex; align-items: center; gap: 10px;">
+                        <input type="radio" name="gender" value="Female"> Female
+                    </label>
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Department</label>
+                <select required>
+                    <option value=""> Select Department </option>
+                    <option value="BE"> Computer Science </option>
+                    <option value="B.Tech"> Information Technology </option>
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label> Student Photo </label>
+                <input type="file">
+
+            </div>
+
+            <div class="form-group">
+                <label> Address</label>
+                <textarea rows="4" cols="40" placeholder="Enter your full address" required></textarea>
+            </div>
+
+
+            <div class="form-group" style="justify-content: center;">
+                <input type="submit">
+                <input type="reset">
+
+            </div>
+
+        </fieldset>
+
+    </form>
+
+
+</body>
+
+</html>

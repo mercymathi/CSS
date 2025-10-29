@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration</title>
+  <style>
+    .form-group {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      width: 200px;
+      font-weight: bold;
+      text-align: right;
+      margin-right: 20px;
+    }
+
+    .form-group input {
+      padding: 8px;
+      font-size: 14px;
+      width: 300px;
+    }
+
+    form {
+      background-color: rgba(50, 1, 58, 0.5);
+      width: 700px;
+      padding: 40px;
+      margin: 40px auto;
+      color: aliceblue;
+      font-family: 'Trebuchet MS', sans-serif;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+    }
+
+    legend {
+      font-size: 24px;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    body {
+      background-image: url(./assest/SRL_image_1.webp);
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+  </style>
+</head>
+<body>
+
+  <form>
+    <fieldset>
+      <legend>STUDENT REGISTRATION FORM</legend>
+
+      <div class="form-group">
+        <label for="studentId">Enter the student ID</label>
+        <input type="text" id="studentId" placeholder="Enter your username (ex: mercypriya)" required>
+      </div>
+
+      <!-- Add more fields below for a full form -->
+      <div class="form-group">
+        <label for="email">Email ID</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Create a password" required>
+      </div>
+    </fieldset>
+  </form>
+
+</body>
+</html>
